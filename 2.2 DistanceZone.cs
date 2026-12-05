@@ -7,10 +7,8 @@ public class DistanceZone : MonoBehaviour
 
     void Start()
     {
-        // 1. Считаем расстояние
         float distance = Vector3.Distance(user.position, target.position);
 
-        // 2. Определяем зону через switch с диапазонами
         string zone = distance switch
         {
             < 1f => "too close",
@@ -19,10 +17,8 @@ public class DistanceZone : MonoBehaviour
             _ => "far"
         };
 
-        // 3. Выводим расстояние и зону
         Debug.Log("Distance: " + distance + ", zone: " + zone);
 
-        // 4. Проверка на предупреждение
         if (zone == "too close")
         {
             Debug.Log("Warning: object is too close!");
