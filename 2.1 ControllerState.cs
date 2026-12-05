@@ -7,17 +7,15 @@ public class ControllerState : MonoBehaviour
 
     void Start()
     {
-        // 1. Получаем имя состояния по числу mode
         string name = mode switch
         {
             0 => "Idle",
             1 => "Tracking",
             2 => "Menu",
             3 => "Paused",
-            _ => "Unknown" // _ означает "во всех остальных случаях"
+            _ => "Unknown"
         };
 
-        // 2. Получаем цвет по числу mode
         Color color = mode switch
         {
             0 => Color.gray,
@@ -27,13 +25,11 @@ public class ControllerState : MonoBehaviour
             _ => Color.black
         };
 
-        // 3. Красим индикатор (если он задан)
         if (indicator != null)
         {
             indicator.material.color = color;
         }
 
-        // 4. Выводим в консоль
         Debug.Log("Mode: " + name);
     }
 }
