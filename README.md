@@ -41,47 +41,58 @@ i61: Mushroom Run
 ## Этапы выполнения
 
 | Этап | Что сделано | Дата | Кто |
-|—|—|—|—|
-| 1 | Прототип сцены, героя, грибов | 5.12 | Митрофанова, Щапова |
-| 2 | Управление через Rigidbody | 15.12 | Елисеева |
-| 3 | счет и бонусы | 15.12 | Митрофанова, Щапова |
-| 4 | UI | 19.12 | Елисеева |
-| 5 | Звук, полировка, сборка | 19.12 | все |
+|---|---|---|---|
+| 1 | Прототипирование игровой сцены, персонажа и грибов | 05.12 | Митрофанова, Щапова |
+| 2 | Реализация управления персонажем через Rigidbody | 15.12 | Елисеева |
+| 3 | Реализация системы счёта и сбора бонусов | 15.12 | Митрофанова, Щапова |
+| 4 | Разработка пользовательского интерфейса (UI) | 19.12 | Елисеева |
+| 5 | Настройка звука, визуальная полировка и сборка проекта | 19.12 | Все участники |
 
 ## Структура проекта
 
-Assets/
-├── Scenes/
-│   ├── MainMenu.unity
-│   └── GameScene.unity
+```text
+i61-Mushroom-Run/
+├── Assets/
+│   ├── Scenes/
+│   │   ├── MainMenu.unity
+│   │   └── GameScene.unity
+│   │
+│   ├── Scripts/
+│   │   ├── Player/
+│   │   │   └── PlayerController.cs
+│   │   │
+│   │   ├── Mushrooms/
+│   │   │   ├── MushroomAI.cs
+│   │   │   ├── MushroomCollectible.cs
+│   │   │   ├── MushroomSpawner.cs
+│   │   │   └── MushroomVanish.cs
+│   │   │
+│   │   ├── Game/
+│   │   │   └── GameManager.cs
+│   │   │
+│   │   ├── UI/
+│   │   │   └── UIManager.cs
+│   │   │
+│   │   └── Environment/
+│   │       └── PortalController.cs
+│   │
+│   ├── Prefabs/
+│   │   ├── Player.prefab
+│   │   ├── RedMushroom.prefab
+│   │   ├── BlueMushroom.prefab
+│   │   ├── PurpleMushroom.prefab
+│   │   └── Portal.prefab
+│   │
+│   ├── Models/
+│   ├── Materials/
+│   ├── Textures/
+│   ├── Audio/
+│   └── UI/
 │
-├── Scripts/
-│   ├── Player/
-│   │   └── PlayerController.cs
-│   ├── Mushrooms/
-│   │   ├── MushroomAI.cs
-│   │   ├── MushroomCollectible.cs
-│   │   ├── MushroomSpawner.cs
-│   │   └── MushroomVanish.cs
-│   ├── Game/
-│   │   └── GameManager.cs
-│   ├── UI/
-│   │   └── UIManager.cs
-│   └── Environment/
-│       └── PortalController.cs
-│
-├── Prefabs/
-│   ├── Player.prefab
-│   ├── RedMushroom.prefab
-│   ├── BlueMushroom.prefab
-│   ├── PurpleMushroom.prefab
-│   └── Portal.prefab
-│
-├── Models/
-├── Materials/
-├── Textures/
-├── Audio/
-└── UI/
+├── Packages/
+├── ProjectSettings/
+└── README.md
+```
 
 ## Технологии и скрипты
 
